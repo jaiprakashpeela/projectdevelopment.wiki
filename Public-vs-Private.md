@@ -1,1 +1,3 @@
 # Why a CAPSTONE customer might want you to use a private repository rather than a public one. 
+
+Capstone customers are Entrepreneurs who want to develop software or POC(Proof of concept) for their business expansion. Business point of view, they are bound by govt rules to have patent rights and another set of rules. So if we use a public repository that would be considered an open source code, they cannot have patent rights. So for better security of client data and legal terms, using a private repository is the ideal solution.
